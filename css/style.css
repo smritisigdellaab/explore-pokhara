@@ -1,0 +1,479 @@
+
+/* =========================
+   GLOBAL STYLES
+========================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'DM Sans', sans-serif;
+    color: #172b27;
+    background: #fff;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+/* =========================
+   NAVIGATION BAR
+========================= */
+
+.navbar {
+    height: 85px;
+    padding: 0 8%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.logo {
+    font-size: 25px;
+    font-weight: 700;
+}
+
+.logo span {
+    color: #319b80;
+}
+
+.nav-links {
+    display: flex;
+    list-style: none;
+    gap: 35px;
+    font-size: 14px;
+}
+
+.nav-links a:hover {
+    color: #319b80;
+}
+
+.nav-button,
+.primary-button {
+    background: #218c72;
+    color: white;
+    padding: 14px 23px;
+    border-radius: 5px;
+    font-size: 14px;
+    transition: background .3s;
+}
+
+.nav-button:hover,
+.primary-button:hover {
+    background: #176b57;
+}
+
+/* =========================
+   HERO SECTION
+========================= */
+
+.hero {
+    min-height: 640px;
+    display: flex;
+    align-items: center;
+    padding: 80px 10%;
+    color: white;
+
+    background:
+        linear-gradient(
+            90deg,
+            rgba(7, 31, 29, .70),
+            rgba(7, 31, 29, .15)
+        ),
+        url("../images/hero.jpg") center/cover no-repeat;
+}
+
+.hero-content {
+    max-width: 700px;
+}
+
+.eyebrow {
+    color: #29977c;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    margin-bottom: 18px;
+}
+
+.hero .eyebrow {
+    color: #a9e7d4;
+}
+
+.hero h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(45px, 6vw, 76px);
+    line-height: 1.12;
+    margin-bottom: 24px;
+}
+
+.hero h1 span {
+    color: #a4e2cb;
+}
+
+.hero-description {
+    max-width: 510px;
+    line-height: 1.8;
+    color: #e3eae8;
+    margin-bottom: 30px;
+}
+
+.hero-buttons {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.secondary-button {
+    border: 1px solid white;
+    padding: 13px 20px;
+    border-radius: 5px;
+    font-size: 14px;
+    color: white;
+    transition: background .3s;
+}
+
+.secondary-button:hover {
+    background: rgba(255,255,255,.15);
+}
+
+/* =========================
+   HERO STATISTICS
+========================= */
+
+.hero-stats {
+    display: flex;
+    gap: 45px;
+    margin-top: 65px;
+}
+
+.hero-stats div {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.hero-stats strong {
+    font-size: 24px;
+}
+
+.hero-stats span {
+    font-size: 12px;
+    color: #d1dfdb;
+}
+
+/* =========================
+   GENERAL SECTIONS
+========================= */
+
+.section {
+    padding: 90px 10%;
+}
+
+.section h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 40px;
+    margin-bottom: 20px;
+}
+
+/* =========================
+   INTRODUCTION
+========================= */
+
+.intro {
+    text-align: center;
+    max-width: 900px;
+    margin: auto;
+}
+
+.intro > p:last-child {
+    color: #71817c;
+    line-height: 1.9;
+}
+
+/* =========================
+   DESTINATIONS
+========================= */
+
+.destinations {
+    background: #fff;
+}
+
+.section-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 30px;
+}
+
+.section-heading > a {
+    color: #218c72;
+}
+
+.destination-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.destination-card {
+    border-radius: 10px;
+    overflow: hidden;
+    background: #fff;
+    box-shadow: 0 8px 30px rgba(0,0,0,.08);
+    transition: transform .3s, box-shadow .3s;
+}
+
+.destination-card:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 15px 35px rgba(0,0,0,.12);
+}
+
+.destination-card img {
+    width: 100%;
+    height: 230px;
+    object-fit: cover;
+    display: block;
+}
+
+.card-content {
+    padding: 24px;
+}
+
+.card-content span {
+    font-size: 11px;
+    color: #218c72;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.card-content h3 {
+    font-size: 22px;
+    margin: 10px 0;
+}
+
+.card-content p {
+    color: #71817c;
+    line-height: 1.7;
+}
+
+/* =========================
+   ACTIVITIES
+========================= */
+
+.activities {
+    background: #eff7f3;
+    text-align: center;
+}
+
+.activities > p:last-child {
+    color: #71817c;
+    line-height: 1.7;
+}
+
+/* =========================
+   TRAVEL BLOG
+========================= */
+
+.blog {
+    text-align: center;
+}
+
+.blog > p:last-child {
+    color: #71817c;
+    line-height: 1.7;
+}
+
+/* =========================
+   FOOTER
+========================= */
+
+footer {
+    background: #102c27;
+    color: white;
+    padding: 45px 10%;
+    text-align: center;
+    line-height: 2;
+}
+
+footer p {
+    color: #c4d5cf;
+    font-size: 13px;
+}
+
+/* =========================
+   MOBILE RESPONSIVENESS
+========================= */
+
+@media (max-width: 768px) {
+
+    .navbar {
+        padding: 0 5%;
+    }
+
+    .nav-links {
+        display: none;
+    }
+
+    .nav-button {
+        padding: 11px;
+        font-size: 12px;
+    }
+
+    .hero {
+        min-height: 600px;
+        padding: 70px 7%;
+    }
+
+    .hero-stats {
+        gap: 20px;
+    }
+
+    .hero-stats strong {
+        font-size: 19px;
+    }
+
+    .section {
+        padding: 65px 7%;
+    }
+
+    .section h2 {
+        font-size: 32px;
+    }
+
+    .destination-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .section-heading {
+        align-items: flex-start;
+        gap: 15px;
+    }
+}
+
+/* ACTIVITIES SECTION */
+
+.activities {
+    text-align: center;
+    background: #f0f7f3;
+    padding: 100px 8%;
+}
+
+.activities-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 25px;
+    margin-top: 55px;
+}
+
+.activity-card {
+    background: white;
+    padding: 35px 22px;
+    border-radius: 15px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.05);
+    transition: transform 0.3s ease;
+}
+
+.activity-card:hover {
+    transform: translateY(-8px);
+}
+
+.activity-icon {
+    font-size: 45px;
+    margin-bottom: 20px;
+}
+
+.activity-card h3 {
+    font-size: 21px;
+    margin-bottom: 15px;
+    color: #17352e;
+}
+
+.activity-card p {
+    color: #77817d;
+    line-height: 1.7;
+    font-size: 15px;
+}
+
+@media (max-width: 900px) {
+    .activities-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 550px) {
+    .activities-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+
+/* TRAVEL GUIDES SECTION */
+
+.blog {
+    text-align: center;
+    padding: 100px 8%;
+    background: #ffffff;
+}
+
+.guides-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+    margin-top: 55px;
+    text-align: left;
+}
+
+.guide-card {
+    background: #f0f7f3;
+    padding: 35px;
+    border-radius: 15px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.guide-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.07);
+}
+
+.guide-number {
+    color: #27977c;
+    font-size: 15px;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+.guide-card h3 {
+    color: #17352e;
+    font-size: 23px;
+    margin: 18px 0 12px;
+}
+
+.guide-card p {
+    color: #77817d;
+    line-height: 1.8;
+    font-size: 15px;
+}
+
+.guide-tag {
+    display: inline-block;
+    margin-top: 20px;
+    color: #27977c;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+}
+
+@media (max-width: 650px) {
+    .guides-grid {
+        grid-template-columns: 1fr;
+    }
+}
